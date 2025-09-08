@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.pecsdigital.app-mergeDebugResources-31:/layout/item_list.xml",
+        "source": "com.example.pecsdigital.app-main-34:/layout/item_list.xml"
+    },
+    {
+        "merged": "com.example.pecsdigital.app-mergeDebugResources-31:/layout/activity_main.xml",
+        "source": "com.example.pecsdigital.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.pecsdigital.app-mergeDebugResources-31:/layout/item_grid.xml",
+        "source": "com.example.pecsdigital.app-main-34:/layout/item_grid.xml"
+    }
+]

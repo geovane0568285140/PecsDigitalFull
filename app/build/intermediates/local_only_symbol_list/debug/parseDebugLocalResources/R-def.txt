@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+array modes
+color bgLight
+color blueDark
+color bluePrimary
+color textPrimary
+drawable ic_agua
+drawable ic_ajuda
+drawable ic_banana
+drawable ic_banheiro
+drawable ic_brinquedo
+drawable ic_coco
+drawable ic_comida
+drawable ic_dor
+drawable ic_dor_barriga
+drawable ic_dormir
+drawable ic_familia
+drawable ic_luz
+drawable ic_suco
+drawable ic_tv
+drawable ic_xixi
+id imgIcon
+id recyclerView
+id spinnerMode
+id txtLabel
+id txtTitulo
+layout activity_main
+layout item_grid
+layout item_list
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string mode_grid
+string mode_list
+string title_full
+style Theme.PecsDigital

@@ -1,0 +1,5 @@
+com.example.pecsdigital.test.app-androidTest-0 C:\Users\Geovane\Documents\teste\PecsDigitalFull\app\build\generated\res\resValues\androidTest\debug
+com.example.pecsdigital.test.app-updated_navigation_xml-1 C:\Users\Geovane\Documents\teste\PecsDigitalFull\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.pecsdigital.test.app-mergeDebugAndroidTestResources-2 C:\Users\Geovane\Documents\teste\PecsDigitalFull\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.pecsdigital.test.app-mergeDebugAndroidTestResources-3 C:\Users\Geovane\Documents\teste\PecsDigitalFull\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.pecsdigital.test.app-debugAndroidTest-4 C:\Users\Geovane\Documents\teste\PecsDigitalFull\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

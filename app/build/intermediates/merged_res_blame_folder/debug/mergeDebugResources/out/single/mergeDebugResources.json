@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_banana.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_banana.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_tv.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_tv.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_comida.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_comida.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\layout_item_list.xml.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\layout\\item_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_dormir.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_dormir.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_familia.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_familia.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_luz.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_luz.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_celular.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_celular.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_banheiro.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_banheiro.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_dor.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_dor.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_dor_barriga.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_dor_barriga.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_xixi.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_xixi.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_ajuda.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_ajuda.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_suco.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_suco.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\layout_item_grid.xml.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\layout\\item_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_coco.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_coco.png"
+    },
+    {
+        "merged": "com.example.pecsdigital.app-debug-32:/drawable_ic_ajuda.png.flat",
+        "source": "com.example.pecsdigital.app-main-34:/drawable/ic_ajuda.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_agua.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_agua.png"
+    },
+    {
+        "merged": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-debug-32:\\drawable_ic_brinquedo.png.flat",
+        "source": "C:\\Users\\Geovane\\.gradle\\daemon\\8.13\\com.example.pecsdigital.app-main-34:\\drawable\\ic_brinquedo.png"
+    }
+]

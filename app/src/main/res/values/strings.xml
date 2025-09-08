@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PecsDigital</string>
+    <string name="title_full">Comunicação por Figuras Digital - PROJETO DE EXTENSÃO DO PROF. ROBSON (UFMS/CPPP) E ORIENTANDO GEOVANE (SISTEMAS DE INFORMAÇÃO UFMS/CPPP)</string>
+    <string name="mode_grid">📱 Modo Grade</string>
+    <string name="mode_list">📋 Modo Lista</string>
+</resources>
